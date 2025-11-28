@@ -1,0 +1,26 @@
+footer{
+    width: 100%;
+    background-color: #3A4224;
+    margin-top: 20px; 
+}
+
+.footer-itens{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 8% 24px 8%;
+    align-items: center;
+}
+
+.copyright{
+    color: #EBC181;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.social-media-buttons a{
+    text-decoration: none;
+    color: #EBC181;
+    font-size: 28px;
+    margin-left: 20px;
+    transition: color 0.3s ease;
+}

@@ -1,0 +1,56 @@
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    width: 100%;
+    background-color: #3A4224;    
+}
+
+.interface {
+    max-width: 1800px;
+    margin: 0 auto;    
+}
+
+header .interface {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   height: 120px;
+}
+
+header .logo img {
+    max-width: 180px;
+}
+
+header .menu nav ul li {
+    display: inline-block;
+    margin-left: 40px;
+}
+
+header .menu nav ul li a {
+    text-decoration: none;
+    color: #EBC181;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.menu nav ul li a:hover {
+    color: #f6d09a;
+}
+
+header .btn-login button {
+    background-color: #EBC181;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+header .btn-login button:hover {
+    background-color: #d9a765;
+}
